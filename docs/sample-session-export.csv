@@ -1,0 +1,15 @@
+session_id,routine_id,start_time,end_time,round_count,duration_seconds,calories_estimate
+550e8400-e29b-41d4-a716-446655440000,abcd1234-5678-efgh-9012-ijklmnopqrst,2025-09-08T10:00:00Z,2025-09-08T11:30:00Z,12,5400,450
+
+event_id,session_id,timestamp,event_type,round_number,details
+1,550e8400-e29b-41d4-a716-446655440000,2025-09-08T10:00:00Z,session_start,,Warmup started
+2,550e8400-e29b-41d4-a716-446655440000,2025-09-08T10:05:00Z,round_start,1,Round 1 started
+3,550e8400-e29b-41d4-a716-446655440000,2025-09-08T10:08:00Z,lap_mark,,Marked at 3 minutes
+4,550e8400-e29b-41d4-a716-446655440000,2025-09-08T10:10:00Z,round_end,1,Round 1 ended
+5,550e8400-e29b-41d4-a716-446655440000,2025-09-08T10:11:00Z,rest_start,1,Rest period started
+6,550e8400-e29b-41d4-a716-446655440000,2025-09-08T10:12:00Z,rest_end,1,Rest period ended
+7,550e8400-e29b-41d4-a716-446655440000,2025-09-08T10:12:00Z,round_start,2,Round 2 started
+...
+25,550e8400-e29b-41d4-a716-446655440000,2025-09-08T11:25:00Z,round_end,12,Round 12 ended
+26,550e8400-e29b-41d4-a716-446655440000,2025-09-08T11:25:00Z,cooldown_start,,Cooldown started
+27,550e8400-e29b-41d4-a716-446655440000,2025-09-08T11:30:00Z,session_end,,Session completed

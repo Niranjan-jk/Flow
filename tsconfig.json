@@ -1,0 +1,17 @@
+{
+  "extends": "@react-native/tsconfig/tsconfig.json",
+  "compilerOptions": {
+    "jsx": "react",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true
+  },
+  "include": [
+    "src",
+    "__tests__",
+    "index.tsx",
+    "App.tsx"
+  ]
+}
